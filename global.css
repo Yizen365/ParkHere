@@ -1,0 +1,47 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+ 
+@import "nativewind/theme";
+
+@theme {
+    --color-background: #ffffff;
+    --color-foreground: #081126;
+    --color-card: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-muted: #f8faff;
+    --color-input-bg: #f8faff;
+    --color-input-border: #d8def2;
+    --color-input-border-focus: #5b73ff;
+    --color-input-border-error: #ef4444;
+    --color-button-primary: #3366ff;
+    --color-button-primary-foreground: #ffffff;
+    --color-button-primary-pressed: #274fd4;
+    --color-text-title: #0f172a;
+    --color-text-subtitle: #475569;
+    --color-placeholder: #94a3b8;
+    --color-muted: #64748b;
+    --color-divider: #e2e8f0;
+    --color-success: #16a34a;
+    --color-destructive: #ef4444;
+
+    --spacing-0: 0px;
+    --spacing-1: 4px;
+    --spacing-2: 8px;
+    --spacing-3: 12px;
+    --spacing-4: 16px;
+    --spacing-5: 20px;
+    --spacing-6: 24px;
+    --spacing-7: 28px;
+    --spacing-8: 32px;
+    --spacing-9: 36px;
+    --spacing-10: 40px;
+    --spacing-11: 44px;
+    --spacing-12: 48px;
+    --spacing-14: 56px;
+    --spacing-16: 64px;
+    --spacing-18: 72px;
+    --spacing-20: 80px;
+    --spacing-24: 96px;
+    --spacing-30: 120px;
+}
