@@ -8,16 +8,12 @@ export default function useProtectedRoute() {
     const router = useRouter();
 
     useEffect(() => {
-        if (loading) {
+        if (loading || (user && !profile)) {
             return;
         }
             
         const inAuthGroup = segments[0] === "(auth)";
         const currentGroup = segments[0];
-
-        if (user && !profile) {
-            return;
-        }
 
         if (!user) {
             if (!inAuthGroup) {
