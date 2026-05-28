@@ -1,12 +1,12 @@
 import React from 'react'
 import { Text, View } from 'react-native'
 
-const map = () => {
+const history = () => {
   return (
     <View>
-      <Text>map</Text>
+      <Text>history</Text>
     </View>
   )
 }
 
-export default map
+export default history

@@ -19,12 +19,12 @@ export default function DriverTabsLayout() {
       />
 
       <Tabs.Screen
-        name="map"
+        name="history"
         options={{
-          title: "Map",
+          title: "History",
           tabBarIcon: ({ color, size }) => (
             <MaterialCommunityIcons
-              name="map"
+              name="history"
               size={size}
               color={color}
             />
@@ -33,12 +33,12 @@ export default function DriverTabsLayout() {
       />
 
       <Tabs.Screen
-        name="history"
+        name="account"
         options={{
-          title: "History",
+          title: "Account",
           tabBarIcon: ({ color, size }) => (
             <MaterialCommunityIcons
-              name="history"
+              name="account"
               size={size}
               color={color}
             />
